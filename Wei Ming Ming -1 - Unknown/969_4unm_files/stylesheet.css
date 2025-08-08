@@ -1,0 +1,108 @@
+._idgenanimation {
+  -webkit-transform: translate(0, 0);
+  -webkit-transform-origin: 50% 50%;
+  border-bottom-width: 0;
+  border-left-width: 0;
+  border-right-width: 0;
+  border-top-width: 0;
+  display: block;
+  height: 284px;
+  left: 168px;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  position: absolute;
+  text-rendering: optimizeSpeed;
+  top: 176px;
+  transform: translate(0, 0);
+  transform-origin: 50% 50%;
+  width: 190px;
+}
+._idgenanimation1 {
+  -webkit-transform: translate(0, 0);
+  -webkit-transform-origin: 50% 50%;
+  border-bottom-width: 0;
+  border-left-width: 0;
+  border-right-width: 0;
+  border-top-width: 0;
+  display: block;
+  height: 284px;
+  left: 476px;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  position: absolute;
+  text-rendering: optimizeSpeed;
+  top: 176px;
+  transform: translate(0, 0);
+  transform-origin: 50% 50%;
+  width: 183px;
+}
+._idgenobjectattribute {
+  height: 100%;
+  left: 0;
+  min-width: 100%;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+.calibre {
+  border-bottom-width: 0;
+  border-left-width: 0;
+  border-right-width: 0;
+  border-top-width: 0;
+  display: block;
+  font-size: 1em;
+  height: 595px;
+  margin-bottom: 0;
+  margin-left: 5pt;
+  margin-right: 5pt;
+  margin-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  text-rendering: optimizeSpeed;
+  width: 842px;
+}
+.calibre1 {
+  display: block;
+  font-size: 1em;
+  margin-bottom: 0;
+  margin-left: 5pt;
+  margin-right: 5pt;
+  margin-top: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+.calibre2 {
+  display: block;
+  list-style-type: decimal;
+  margin-bottom: 1em;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 1em;
+}
+.calibre3 {
+  display: block;
+  font-size: 1.66667em;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 0.83em;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 0.83em;
+}
+.calibre4 {
+  display: list-item;
+}
